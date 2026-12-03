@@ -1,0 +1,5 @@
+Aarav Sharma
+Junior Backend Developer
+
+Skills: Python, SQL, Git
+Experience: Built a Python application to track library books.

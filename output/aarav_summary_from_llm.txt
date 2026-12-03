@@ -1,0 +1,1 @@
+Aarav Sharma is a Junior Backend Developer with skills in Python, SQL, and Git. He has experience building a Python application for library book tracking.

@@ -1,0 +1,5 @@
+Priya Nair
+Data Analyst
+
+Skills: Python, SQL, Excel
+Experience: Created Python scripts to clean and analyze sales data.

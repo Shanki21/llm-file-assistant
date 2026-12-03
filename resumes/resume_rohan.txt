@@ -1,0 +1,5 @@
+Rohan Verma
+Frontend Developer
+
+Skills: JavaScript, React, CSS
+Experience: Built responsive dashboards for a retail website.

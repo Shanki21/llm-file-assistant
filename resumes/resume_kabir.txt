@@ -1,0 +1,5 @@
+Kabir Singh
+Java Developer
+
+Skills: Java, Spring Boot, PostgreSQL
+Experience: Developed REST APIs for an inventory management system.
